@@ -20,7 +20,6 @@ Business and computer programming at UT Austin (Canfield Business Honors). I pit
 | [garvis-v5](https://github.com/Agent-Tiger/garvis-v5) | Voice-first AI learning companion · [live](https://garvis-v5-4tu4.vercel.app) | FastAPI, Next.js |
 | [impact-alpha](https://github.com/Agent-Tiger/impact-alpha) | Compare charities by what a donation achieves | React, TypeScript |
 | [keepr-website](https://github.com/Agent-Tiger/keepr-website) | Site for Keepr, student summer storage · [live app](https://finalized-keepr.vercel.app) (Next.js, Supabase) | React, Vite |
-| [no-insta-or-tiktok](https://github.com/Agent-Tiger/no-insta-or-tiktok) | iPhone web app that makes a Screen Time block hard to undo · [live](https://agent-tiger.github.io/no-insta-or-tiktok/) | JavaScript, PWA |
 | [personal-website](https://github.com/Agent-Tiger/personal-website) | My site, with code-drawn dot art · [live](https://www.hamzau.xyz/) | React, Vite |
 
 **Games:** [King of the Hill](https://agent-tiger.github.io/king-of-the-hill/) · [ImpossiBall](https://agent-tiger.github.io/ImpossiBall/) (Unity, playable in the browser)
